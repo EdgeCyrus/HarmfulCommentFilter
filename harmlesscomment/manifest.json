@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "清净 CleanFeed - B站评论过滤",
+  "version": "0.2.1",
+  "description": "识别 Bilibili 新版 Shadow DOM 评论，支持贬损标签和自定义屏蔽词。",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.bilibili.com/*",
+    "https://t.bilibili.com/*",
+    "https://space.bilibili.com/*"
+  ],
+  "action": {
+    "default_title": "清净 CleanFeed",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.bilibili.com/*",
+        "https://t.bilibili.com/*",
+        "https://space.bilibili.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

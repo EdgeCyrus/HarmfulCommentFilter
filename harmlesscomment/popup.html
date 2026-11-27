@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>清净 CleanFeed</title>
+  <style>
+    body{font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;width:290px;margin:0;padding:16px;color:#222;background:#fff}
+    h1{font-size:17px;margin:0 0 4px} .sub{color:#777;font-size:12px;margin-bottom:14px}
+    label{display:flex;align-items:center;justify-content:space-between;margin:13px 0;gap:12px}
+    select,button{font:inherit;border:1px solid #ddd;border-radius:8px;padding:7px;background:#fff}
+    button{width:100%;background:#fb7299;color:#fff;border:0;font-weight:600;margin-top:10px;cursor:pointer}
+    .note{font-size:11px;color:#888;margin-top:12px}
+  </style>
+</head>
+<body>
+  <h1>🧹 清净 CleanFeed</h1>
+  <div class="sub">Bilibili 网页评论过滤 · 本地运行</div>
+  <label>启用过滤 <input id="enabled" type="checkbox"></label>
+  <label>过滤强度
+    <select id="level">
+      <option value="low">轻度：明显辱骂</option>
+      <option value="medium">中度：辱骂 + 攻击性表达</option>
+      <option value="high">严格：再加上恶意抬杠信号</option>
+    </select>
+  </label>
+  <label>过滤阴阳怪气 <input id="snark" type="checkbox"></label>
+  <label>过滤纯情绪宣泄 <input id="venting" type="checkbox"></label>
+  <label>过滤贬损标签（如“孝子”“龟男”） <input id="derogatoryLabels" type="checkbox"></label>
+  <label style="display:block">自定义屏蔽词（用逗号或换行分隔）
+    <textarea id="customTerms" rows="3" style="box-sizing:border-box;width:100%;margin-top:6px;padding:7px;border:1px solid #ddd;border-radius:8px;font:inherit;resize:vertical" placeholder="例如：饭圈、带节奏"></textarea>
+  </label>
+  <button id="save">保存设置</button>
+  <div class="note">只折叠，不删除。你可以在评论原位置点“仍然查看”恢复。当前版本使用本地规则，不会把评论发送到服务器。</div>
+  <script src="popup.js"></script>
+</body>
+</html>

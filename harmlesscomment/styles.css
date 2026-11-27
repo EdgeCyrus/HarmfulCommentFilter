@@ -1,0 +1,37 @@
+.cf-placeholder {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  box-sizing: border-box !important;
+  padding: 11px 14px !important;
+  margin: 8px 0 !important;
+  border: 1px dashed #e5b5c4 !important;
+  border-radius: 9px !important;
+  background: #fff8fb !important;
+  color: #76515e !important;
+  font: 13px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+.cf-placeholder button {
+  flex: 0 0 auto !important;
+  border: 0 !important;
+  border-radius: 6px !important;
+  padding: 6px 10px !important;
+  background: #fb7299 !important;
+  color: #fff !important;
+  cursor: pointer !important;
+  font: inherit !important;
+}
+#cleanfeed-status {
+  position: fixed !important;
+  right: 12px !important;
+  bottom: 12px !important;
+  z-index: 2147483647 !important;
+  padding: 7px 11px !important;
+  border-radius: 8px !important;
+  background: rgba(35, 35, 40, .88) !important;
+  color: #fff !important;
+  font: 12px/1.4 -apple-system, BlinkMacSystemFont, sans-serif !important;
+  pointer-events: none !important;
+  box-shadow: 0 2px 8px #0003 !important;
+}
